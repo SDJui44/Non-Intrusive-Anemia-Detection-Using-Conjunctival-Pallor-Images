@@ -1,0 +1,2 @@
+# Non-Intrusive-Anemia-Detection-Using-Conjunctival-Pallor-Images
+ A lightweight hybrid VGG16-MobileNetV2 model for non-invasive anemia detection using the CP-AnemiC dataset of conjunctival images. Despite achieving perfect sensitivity, the model struggled with specificity due to dataset limitations and class imbalance. Also highlights critical challenges in balancing computational efficiency with accuracy.
